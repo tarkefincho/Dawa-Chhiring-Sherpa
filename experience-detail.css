@@ -1,0 +1,22 @@
+.experience-detail{max-width:1320px;margin:0 auto;padding:150px 9% 88px}
+.experience-back{display:inline-block;margin-bottom:48px;color:var(--muted);font:8px var(--mono);letter-spacing:.13em;transition:color .2s}
+.experience-back:hover,.experience-detail-footer a:hover{color:var(--accent)}
+.experience-detail>.eyebrow{margin:0 0 17px}
+.experience-detail h1{margin:0;color:var(--paper);font:clamp(56px,9vw,112px)/.9 var(--serif);letter-spacing:-.055em}
+.experience-detail h1 em{color:var(--accent);font-weight:500}
+.experience-detail-subtitle{margin:24px 0 0;color:var(--muted);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.experience-detail-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:clamp(50px,10vw,150px);margin-top:78px;padding-top:28px;border-top:1px solid var(--line)}
+.experience-detail-label{margin:0 0 13px;color:var(--accent);font:8px var(--mono);letter-spacing:.15em}
+.experience-detail-copy h2,.campaign-episodes-heading h2{margin:0 0 20px;color:var(--paper);font:clamp(30px,4vw,44px)/1 var(--serif);letter-spacing:-.035em}
+.experience-detail-copy>p:not(.experience-detail-label){max-width:600px;margin:0 0 17px;color:#b8b4ac;font-size:13px;line-height:1.85}
+.campaign-episodes-heading{margin-bottom:24px}
+.campaign-episodes-heading h2{margin-bottom:0}
+.campaign-episode{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;border-top:1px solid var(--line);transition:padding .2s ease}
+.campaign-episode:last-child{border-bottom:1px solid var(--line)}
+.campaign-episode:hover{padding-left:5px}
+.campaign-episode-title{color:var(--paper);font:22px/1.1 var(--serif)}
+.campaign-episode-action{color:var(--muted);font:8px var(--mono);letter-spacing:.12em;transition:color .2s}
+.campaign-episode:hover .campaign-episode-action{color:#e6d9c9}
+.experience-detail-footer{display:flex;justify-content:space-between;gap:20px;max-width:1320px;margin:0 auto;padding:22px 9% 32px;border-top:1px solid var(--line);color:var(--muted);font:8px var(--mono);letter-spacing:.13em}
+@media(max-width:760px){.experience-detail{padding:118px 6% 64px}.experience-back{margin-bottom:38px}.experience-detail h1{font-size:clamp(52px,12vw,82px)}.experience-detail-layout{grid-template-columns:1fr;gap:44px;margin-top:54px}.experience-detail-copy>p:not(.experience-detail-label){font-size:12px}.experience-detail-footer{padding-right:6%;padding-left:6%}}
+
