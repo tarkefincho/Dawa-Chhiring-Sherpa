@@ -333,3 +333,23 @@ footer h2{margin:0 0 38px}
   .footer-bottom span{order:initial;width:auto}
   .footer-bottom>a:last-child{margin-left:0}
 }
+
+/* Professional experience */
+.experience-panel{display:grid;width:82%;max-width:1200px;grid-template-columns:minmax(180px,.72fr) minmax(0,1.28fr);gap:clamp(32px,7vw,100px);margin:82px auto 104px;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.experience-heading .eyebrow{margin:0 0 14px}
+.experience-heading h2{font:clamp(38px,4.4vw,58px)/.98 var(--serif);letter-spacing:-.045em;margin:0;color:var(--paper)}
+.experience-list{display:grid;gap:0}
+.experience-entry{display:grid;grid-template-columns:minmax(130px,.55fr) minmax(0,1.45fr);gap:24px;padding:22px 0}
+.experience-entry:first-child{padding-top:4px}
+.experience-entry+.experience-entry{border-top:1px solid var(--line)}
+.experience-date{margin:7px 0 0;font:8px var(--mono);letter-spacing:.13em;color:var(--accent)}
+.experience-copy h3{margin:0;font:25px/1.1 var(--serif);letter-spacing:-.025em;color:var(--paper)}
+.experience-company{margin:7px 0 10px;font-size:11px;color:#e6d9c9}
+.experience-company span{color:var(--muted)}
+.experience-copy>p:last-child{max-width:540px;margin:0;color:#aaa69d;font-size:11px;line-height:1.75}
+.experience-more{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding-bottom:5px;border-bottom:1px solid #5b5145;font:8px var(--mono);letter-spacing:.14em;color:#d9d0c2;transition:color .2s,border-color .2s}
+.experience-more span{color:var(--accent);font-size:12px;transition:transform .2s}
+.experience-more:hover{color:#fff;border-color:var(--accent)}
+.experience-more:hover span{transform:translate(2px,-2px)}
+@media(max-width:760px){.experience-panel{width:88%;grid-template-columns:1fr;gap:28px;margin:58px auto 76px;padding:27px 0}.experience-heading h2{font-size:46px}.experience-entry{grid-template-columns:1fr;gap:9px;padding:19px 0}.experience-entry:first-child{padding-top:0}.experience-date{margin:0}.experience-copy h3{font-size:23px}.experience-copy>p:last-child{font-size:12px}}
+@media(max-width:520px){.experience-project-heading{align-items:flex-start;flex-direction:column;gap:8px}}
